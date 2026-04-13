@@ -1,0 +1,73 @@
+C:\Users\caioo\OneDrive\Área de Trabalho\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\caioo\OneDrive\Área de Trabalho\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\bin\Debug\net9.0\appsettings.json
+C:\Users\caioo\OneDrive\Área de Trabalho\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\bin\Debug\net9.0\ZeldaIntegrationApi.staticwebassets.endpoints.json
+C:\Users\caioo\OneDrive\Área de Trabalho\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\bin\Debug\net9.0\ZeldaIntegrationApi.exe
+C:\Users\caioo\OneDrive\Área de Trabalho\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\bin\Debug\net9.0\ZeldaIntegrationApi.deps.json
+C:\Users\caioo\OneDrive\Área de Trabalho\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\bin\Debug\net9.0\ZeldaIntegrationApi.runtimeconfig.json
+C:\Users\caioo\OneDrive\Área de Trabalho\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\bin\Debug\net9.0\ZeldaIntegrationApi.dll
+C:\Users\caioo\OneDrive\Área de Trabalho\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\bin\Debug\net9.0\ZeldaIntegrationApi.pdb
+C:\Users\caioo\OneDrive\Área de Trabalho\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\caioo\OneDrive\Área de Trabalho\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\caioo\OneDrive\Área de Trabalho\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\caioo\OneDrive\Área de Trabalho\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\caioo\OneDrive\Área de Trabalho\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\caioo\OneDrive\Área de Trabalho\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\ZeldaIntegrationApi.csproj.AssemblyReference.cache
+C:\Users\caioo\OneDrive\Área de Trabalho\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\caioo\OneDrive\Área de Trabalho\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\ZeldaIntegrationApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\caioo\OneDrive\Área de Trabalho\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\ZeldaIntegrationApi.AssemblyInfoInputs.cache
+C:\Users\caioo\OneDrive\Área de Trabalho\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\ZeldaIntegrationApi.AssemblyInfo.cs
+C:\Users\caioo\OneDrive\Área de Trabalho\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\ZeldaIntegrationApi.csproj.CoreCompileInputs.cache
+C:\Users\caioo\OneDrive\Área de Trabalho\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\ZeldaIntegrationApi.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\caioo\OneDrive\Área de Trabalho\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\ZeldaIntegrationApi.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\caioo\OneDrive\Área de Trabalho\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\caioo\OneDrive\Área de Trabalho\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\caioo\OneDrive\Área de Trabalho\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\caioo\OneDrive\Área de Trabalho\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\scopedcss\bundle\ZeldaIntegrationApi.styles.css
+C:\Users\caioo\OneDrive\Área de Trabalho\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\caioo\OneDrive\Área de Trabalho\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\caioo\OneDrive\Área de Trabalho\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\caioo\OneDrive\Área de Trabalho\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\caioo\OneDrive\Área de Trabalho\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\caioo\OneDrive\Área de Trabalho\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\ZeldaInt.E89814D4.Up2Date
+C:\Users\caioo\OneDrive\Área de Trabalho\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\ZeldaIntegrationApi.dll
+C:\Users\caioo\OneDrive\Área de Trabalho\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\refint\ZeldaIntegrationApi.dll
+C:\Users\caioo\OneDrive\Área de Trabalho\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\ZeldaIntegrationApi.pdb
+C:\Users\caioo\OneDrive\Área de Trabalho\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\ZeldaIntegrationApi.genruntimeconfig.cache
+C:\Users\caioo\OneDrive\Área de Trabalho\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\ref\ZeldaIntegrationApi.dll
+C:\Users\silva\OneDrive\Desktop\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\silva\OneDrive\Desktop\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\bin\Debug\net9.0\appsettings.json
+C:\Users\silva\OneDrive\Desktop\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\bin\Debug\net9.0\ZeldaIntegrationApi.staticwebassets.endpoints.json
+C:\Users\silva\OneDrive\Desktop\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\bin\Debug\net9.0\ZeldaIntegrationApi.exe
+C:\Users\silva\OneDrive\Desktop\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\bin\Debug\net9.0\ZeldaIntegrationApi.deps.json
+C:\Users\silva\OneDrive\Desktop\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\bin\Debug\net9.0\ZeldaIntegrationApi.runtimeconfig.json
+C:\Users\silva\OneDrive\Desktop\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\bin\Debug\net9.0\ZeldaIntegrationApi.dll
+C:\Users\silva\OneDrive\Desktop\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\bin\Debug\net9.0\ZeldaIntegrationApi.pdb
+C:\Users\silva\OneDrive\Desktop\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\silva\OneDrive\Desktop\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\silva\OneDrive\Desktop\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\silva\OneDrive\Desktop\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\silva\OneDrive\Desktop\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\silva\OneDrive\Desktop\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\ZeldaIntegrationApi.csproj.AssemblyReference.cache
+C:\Users\silva\OneDrive\Desktop\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\silva\OneDrive\Desktop\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\ZeldaIntegrationApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\silva\OneDrive\Desktop\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\ZeldaIntegrationApi.AssemblyInfoInputs.cache
+C:\Users\silva\OneDrive\Desktop\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\ZeldaIntegrationApi.AssemblyInfo.cs
+C:\Users\silva\OneDrive\Desktop\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\ZeldaIntegrationApi.csproj.CoreCompileInputs.cache
+C:\Users\silva\OneDrive\Desktop\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\ZeldaIntegrationApi.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\silva\OneDrive\Desktop\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\ZeldaIntegrationApi.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\silva\OneDrive\Desktop\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\silva\OneDrive\Desktop\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\silva\OneDrive\Desktop\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\silva\OneDrive\Desktop\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\scopedcss\bundle\ZeldaIntegrationApi.styles.css
+C:\Users\silva\OneDrive\Desktop\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\silva\OneDrive\Desktop\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\silva\OneDrive\Desktop\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\silva\OneDrive\Desktop\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\silva\OneDrive\Desktop\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\swae.build.ex.cache
+C:\Users\silva\OneDrive\Desktop\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\silva\OneDrive\Desktop\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\ZeldaInt.E89814D4.Up2Date
+C:\Users\silva\OneDrive\Desktop\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\ZeldaIntegrationApi.dll
+C:\Users\silva\OneDrive\Desktop\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\refint\ZeldaIntegrationApi.dll
+C:\Users\silva\OneDrive\Desktop\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\ZeldaIntegrationApi.pdb
+C:\Users\silva\OneDrive\Desktop\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\ZeldaIntegrationApi.genruntimeconfig.cache
+C:\Users\silva\OneDrive\Desktop\ZeldaIntegrationApi_Updated\ZeldaIntegrationApi\ZeldaIntegrationApi\obj\Debug\net9.0\ref\ZeldaIntegrationApi.dll

@@ -1,0 +1,6 @@
+@ZeldaIntegrationApi_HostAddress = http://localhost:5169
+
+GET {{ZeldaIntegrationApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
